@@ -1,0 +1,96 @@
+/* Общие стили для всей странице */
+body {
+    background-color: #000000 ; /*темный цвет*/
+    color: #e0e0e0; /* Светлый текст */
+    font-family: Arial, sans-serif; /*Шрифт*/
+    margin: 0; /*Убираем отступы по краям*/
+    padding: 20px; /* Внутреннний отступ*/
+}
+
+/*Заголовок №1*/
+h1 {
+    color: #ff4d4d; /*светло- красный*/
+    text-align: center; /*По центру*/
+}
+
+/* Заголовок №2 */
+h2 {
+    color: #ff4d4d/*Светло-красный*/
+    border-bottom: 2px solid #ff4d4d; /*Линия под заголовком*/
+    padding-bottom: 5px; 
+}
+
+/* Список */
+ul {
+    list-style-type: square; /* квадратные маркеры вместо точек*/
+    padding-left: 20px; 
+}
+
+/*Ссылка*/
+a {
+    color: #4da6ff /*Синий цвет*/
+    text-decoration: none; /*Без подчеркивания*/
+}
+
+/*ССылка при наведении */
+a:hover {
+    text-decoration: underline; /*подчеркивание при наведении*/
+    color: #ff4d4d; /*меняет цвет на красный*/
+}
+
+/*аватарка*/
+.avatar {
+    width: 150px; /*ширина*/
+    height: 150px; /*высота*/
+    border-radius: 50%; /*Округлая форма*/
+    border: 4px solid #ff4d4d; /*красная рамка*/
+    box-shadow: 0 0 20px rgba(255, 77, 77, 0.5); /*красное свечение*/
+    display: block; /*чтобы можно было центрировать*/
+    margin: 20px auto; /*Центрирование по горизонтали */
+    transition: transform 0.3s ease; /*Плавность для эффекта*/
+}
+
+/*эфект при наведении на автарку*/
+.avatar:hover {
+    transform: scale(1.3); /*увеличение на 10 %*/
+    box-shadow: 0 0 30px rgba(255, 77, 77, 0.8);/* ярче свечение */
+
+}
+
+/* Центруем весь контент на странице */
+.main-wrapper {
+    max-width: 800px; /*Ограничиваем ширину, чтобы не расплылось на весь экран*/
+    margin: 0 auto; /* Магия: 0 сверху/снизу, auto слева/справа  = центр*/
+    padding: 20px; /* Немного воздуха внутри блока*/
+    text-align: center; /* центруем текст и строчные элементы внутри*/
+}
+
+.main-wrapper ul {
+    display: inline-block; /*чтобы список стал строчным элементом*/
+    text-align: left; /*вернем вравнивание текста внутри списка влево*/
+    padding-left: 0; /* уберем лишний отступ */
+}
+
+.a:visited {
+    color: #4da6ff; 
+}
+
+/*Анимация для пульсации для h1*/
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        text-shadow: 0 0 5px rgba(255, 77, 77, 0.5);
+    }
+    50% {
+        transform: scale(1.05);
+        text-transform: 0 0 20px rgba(255, 77, 77, 1);
+    }
+    100% {
+        transform: scale(1);
+        text-transform: 0 0 5px rgba(255, 77, 77, 0.5);
+    }
+}
+
+h1 {
+    animation: pulse 3s infinite ease-in-out;
+}
